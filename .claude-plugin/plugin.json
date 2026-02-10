@@ -1,0 +1,8 @@
+{
+  "name": "acf-wiring",
+  "description": "Wire Relume UI landing pages to WordPress ACF fields — creates JSON field groups and updates components",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dan"
+  }
+}
